@@ -1,0 +1,24 @@
+.tag {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 99px;
+    font-size: 13px;
+    font-weight: 700;
+    border: 1.5px solid;
+}
+
+.estado-pendiente {
+    color: var(--brass);
+}
+
+.estado-confirmado {
+    color: var(--blue);
+}
+
+.estado-completado {
+    color: #2e8b57;
+}
+
+.estado-cancelado {
+    color: var(--red);
+}

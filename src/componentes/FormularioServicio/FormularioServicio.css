@@ -1,0 +1,34 @@
+.nuevo-servicio {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 10px;
+    background: var(--card);
+    border: 1px solid var(--line);
+    padding: 16px;
+    margin-top: 14px;
+}
+
+.nuevo-servicio .f {
+    margin: 0;
+}
+
+.nuevo-servicio .f:nth-child(4) {
+    grid-column: 1 / -1;
+}
+
+.nuevo-servicio__acciones {
+    grid-column: 1 / -1;
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 720px) {
+    .nuevo-servicio {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .nuevo-servicio .f:first-child {
+        grid-column: 1 / -1;
+    }
+}
