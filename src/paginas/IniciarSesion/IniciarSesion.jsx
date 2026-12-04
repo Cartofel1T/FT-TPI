@@ -14,7 +14,8 @@ export default function IniciarSesion() {
 
   const enviar = async (e) => {
     e.preventDefault()
-    setError(''); setEnviando(true)
+    setError('');
+    setEnviando(true)
     try {
       await entrar(datos.email, datos.contrasenia)
     } catch (err) {

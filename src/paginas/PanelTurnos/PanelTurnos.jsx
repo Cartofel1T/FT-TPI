@@ -37,7 +37,6 @@ export default function PanelTurnos() {
   useEffect(() => { window.scrollTo(0, 0) }, [])
   useEffect(() => { cargar() }, [cargar])
 
-  // Ejecuta una acción del backend, muestra el resultado y recarga los datos
   const ejecutar = async (accion, mensaje) => {
     setError(''); setAviso('')
     try {
@@ -51,7 +50,6 @@ export default function PanelTurnos() {
     }
   }
 
-  // Crea un servicio nuevo o, si hay uno en edición, guarda sus cambios
   const guardarServicio = async (datos) => {
     if (!editando) return ejecutar(() => crearServicio(datos), 'Servicio agregado')
     const ok = await ejecutar(() => actualizarServicio(editando.id_servicio, datos), 'Servicio actualizado')

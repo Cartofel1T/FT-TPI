@@ -22,7 +22,6 @@ export default function Registro() {
     }
   }
 
-  // Con la sesión iniciada (recién registrado o ya logueado) va al inicio
   if (usuario) return <Redirect to="/" />
 
   return (
